@@ -28,8 +28,8 @@ export const ICE_SERVERS = [
 ];
 
 /**
- * Signalling rendezvous (infra/rendezvous) — pairs phones that cannot see each
- * other on a LAN. Set EXPO_PUBLIC_RENDEZVOUS_URL to override per build.
+ * Signalling rendezvous (https://github.com/Waxolunist/rendezvous) — pairs phones
+ * that cannot see each other on a LAN. Set EXPO_PUBLIC_RENDEZVOUS_URL to override per build.
  */
 export const RENDEZVOUS_URL =
   process.env.EXPO_PUBLIC_RENDEZVOUS_URL ?? 'https://hhfh.v-collaborate.com';

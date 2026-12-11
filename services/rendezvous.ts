@@ -2,7 +2,7 @@ import { RENDEZVOUS_POLL_MS, RENDEZVOUS_TIMEOUT_MS, RENDEZVOUS_URL } from '@/con
 import { multiplayerDebugLog } from './multiplayer-debug-log';
 
 /**
- * Client for the signalling rendezvous (see infra/rendezvous).
+ * Client for the signalling rendezvous (see https://github.com/Waxolunist/rendezvous).
  *
  * Carries two SDP blobs between phones that cannot find each other on a LAN:
  * the host publishes an offer under a short code, the joiner claims it and
